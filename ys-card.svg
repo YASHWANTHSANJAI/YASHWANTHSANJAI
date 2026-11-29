@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660" role="img" aria-labelledby="t d">
+<title id="t">Yashwanth Sanjai S</title>
+<desc id="d">B.Tech Electronics and Communication Engineering, Kalasalingam Academy of Research and Education, Class of 2029. Embedded systems, VLSI and hardware.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1122"/><stop offset="1" stop-color="#070c18"/></linearGradient>
+  <radialGradient id="glow" cx="80%" cy="10%" r="60%"><stop offset="0" stop-color="#3b6fb6" stop-opacity=".22"/><stop offset="1" stop-color="#3b6fb6" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glow2" cx="5%" cy="100%" r="50%"><stop offset="0" stop-color="#8fc4ff" stop-opacity=".08"/><stop offset="1" stop-color="#8fc4ff" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#c9e2ff" fill-opacity=".05"/></pattern>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#f3eee4"/><stop offset=".42" stop-color="#f3eee4"/><stop offset=".5" stop-color="#ffffff"/><stop offset=".53" stop-color="#c9e2ff"/><stop offset=".6" stop-color="#f3eee4"/><stop offset="1" stop-color="#f3eee4"/>
+    <animate attributeName="x1" values="-1.2;1.2" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="-0.2;2.2" dur="6s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8fc4ff" stop-opacity="0"/><stop offset=".5" stop-color="#c9e2ff"/><stop offset="1" stop-color="#8fc4ff" stop-opacity="0"/></linearGradient>
+  <clipPath id="wclip"><rect x="632" y="140" width="304" height="230"/></clipPath>
+  <linearGradient id="fadeL" x1="0" x2="1"><stop offset="0" stop-color="#0e1729"/><stop offset="1" stop-color="#0e1729" stop-opacity="0"/></linearGradient>
+  <linearGradient id="fadeR" x1="0" x2="1"><stop offset="0" stop-color="#0e1729" stop-opacity="0"/><stop offset="1" stop-color="#0e1729"/></linearGradient>
+</defs>
+<style>
+  .serif{font-family:Georgia, 'Times New Roman', serif} .sans{font-family:'Segoe UI', -apple-system, Helvetica, Arial, sans-serif} .mono{font-family:Consolas, 'SFMono-Regular', Menlo, monospace}
+  .kick{font-size:11px;letter-spacing:.28em;fill:#5d6880}
+  .acc{fill:#8fc4ff}
+  .name{font-size:60px;fill:url(#shine);letter-spacing:.5px}
+  .name2{font-size:60px;font-style:italic;fill:#c9e2ff}
+  .up{opacity:0;animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+  @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  .fade{opacity:0;animation:fade 1s ease forwards}
+  @keyframes fade{to{opacity:1}}
+  .draw{stroke-dasharray:1000;stroke-dashoffset:1000;animation:draw 1.6s ease forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  .rw{font-size:20px;font-style:italic;fill:#f3eee4;opacity:0;animation:rot 12s infinite}
+  @keyframes rot{0%{opacity:0;transform:translateY(10px)}3%,22%{opacity:1;transform:none}25%,100%{opacity:0;transform:translateY(-10px)}}
+  .caret{animation:blink 1s steps(1) infinite} @keyframes blink{50%{opacity:0}}
+  .pulse{animation:pulse 2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes pulse{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(3.2)}}
+  .lane{font-size:10.5px;letter-spacing:.14em;fill:#5d6880}
+  .wv{fill:none;stroke-width:1.6;stroke-linejoin:round;animation:scroll 8s linear infinite}
+  .w3{stroke-width:1.8}
+  @keyframes scroll{to{transform:translateX(-320px)}}
+  .cursor{animation:sweep 5s cubic-bezier(.45,0,.55,1) infinite alternate}
+  @keyframes sweep{from{transform:translateX(0)}to{transform:translateX(302px)}}
+  .pj{opacity:0;animation:up .8s ease forwards}
+  .pjl{stroke:#8fc4ff;stroke-width:1.2;stroke-dasharray:210;stroke-dashoffset:210;animation:draw2 1.2s ease forwards}
+  @keyframes draw2{to{stroke-dashoffset:0}}
+  .idx{font-size:11px;letter-spacing:.2em;fill:#8fc4ff}
+  .pt{font-size:21px;fill:#f3eee4}
+  .pd{font-size:12.5px;fill:#97a1b3}
+  .ptech{font-size:10.5px;letter-spacing:.08em;fill:#5d6880}
+  .edge{animation:edge 7s linear infinite}
+  @keyframes edge{from{stroke-dashoffset:0}to{stroke-dashoffset:-3200}}
+  .spin{animation:spin 30s linear infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .led{animation:led 1.6s ease-in-out infinite} @keyframes led{50%{opacity:.25}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important} .up,.fade,.pj,.rw:first-of-type{opacity:1} .draw,.pjl{stroke-dashoffset:0}}
+</style>
+
+<!-- frame -->
+<rect x="10" y="10" width="980" height="640" rx="20" fill="url(#bg)"/>
+<rect x="10" y="10" width="980" height="640" rx="20" fill="url(#dots)"/>
+<rect x="10" y="10" width="980" height="640" rx="20" fill="url(#glow)"/>
+<rect x="10" y="10" width="980" height="640" rx="20" fill="url(#glow2)"/>
+<rect x="10.5" y="10.5" width="979" height="639" rx="19.5" fill="none" stroke="rgba(201,226,255,.12)"/>
+<rect x="10.5" y="10.5" width="979" height="639" rx="19.5" fill="none" stroke="#c9e2ff" stroke-opacity=".7" stroke-width="1.2" stroke-dasharray="180 3060" class="edge"/>
+<rect x="22" y="22" width="956" height="616" rx="13" fill="none" stroke="#c9e2ff" stroke-opacity=".04"/>
+
+<!-- header -->
+<g class="fade" style="animation-delay:.1s">
+  <circle cx="64" cy="54" r="21" fill="none" stroke="#f3eee4" stroke-opacity=".5"/>
+  <circle cx="64" cy="54" r="26" fill="none" stroke="#8fc4ff" stroke-opacity=".35" stroke-dasharray="2 5" class="spin"/>
+  <text x="64" y="60" text-anchor="middle" class="serif" font-size="17" font-style="italic" fill="#f3eee4">YS</text>
+  <text x="100" y="50" class="mono kick">ELECTRONICS &amp; COMMUNICATION</text>
+  <text x="100" y="67" class="mono" font-size="11" letter-spacing=".28em" fill="#8fc4ff">ENGINEER IN THE MAKING</text>
+</g>
+<g class="fade" style="animation-delay:.3s">
+  <rect x="744" y="36" width="208" height="34" rx="17" fill="#8fc4ff" fill-opacity=".06" stroke="rgba(201,226,255,.12)"/>
+  <circle cx="766" cy="53" r="4" fill="#5fd39b"/><circle cx="766" cy="53" r="4" fill="#5fd39b" class="pulse"/>
+  <text x="780" y="57" class="mono" font-size="10.5" letter-spacing=".18em" fill="#f3eee4">OPEN TO INTERNSHIPS</text>
+</g>
+<line x1="50" y1="96" x2="950" y2="96" stroke="rgba(201,226,255,.12)" class="draw" style="animation-delay:.3s"/>
+
+<!-- identity -->
+<text x="50" y="140" class="mono kick up" style="animation-delay:.4s">B.TECH · CLASS OF <tspan class="acc">2029</tspan></text>
+<text x="46" y="205" class="serif name up" style="animation-delay:.55s">Yashwanth</text>
+<text x="46" y="266" class="serif name2 up" style="animation-delay:.75s">Sanjai S<tspan fill="#8fc4ff">.</tspan></text>
+<g class="up" style="animation-delay:.95s">
+  <text x="50" y="306" class="sans" font-size="15" fill="#97a1b3">Kalasalingam Academy of Research and Education</text>
+  <text x="50" y="328" class="sans" font-size="13" fill="#5d6880">Tamil Nadu, India  ·  Tamil · English · Hindi</text>
+</g>
+<g class="fade" style="animation-delay:1.15s">
+  <text x="50" y="378" class="mono kick">FOCUS</text>
+  <line x1="108" y1="374" x2="120" y2="374" stroke="#8fc4ff"/>
+  <text x="130" y="379" class="serif rw" style="animation-delay:0s">Embedded Systems</text><text x="130" y="379" class="serif rw" style="animation-delay:3s">VLSI Design</text><text x="130" y="379" class="serif rw" style="animation-delay:6s">Digital Logic</text><text x="130" y="379" class="serif rw" style="animation-delay:9s">Hardware</text>
+</g>
+<text x="50" y="422" class="serif up" font-size="17" font-style="italic" fill="#97a1b3" style="animation-delay:1.3s">I don’t stop at <tspan fill="#f3eee4">how</tspan>. I chase the <tspan fill="#c9e2ff">why</tspan>.<tspan class="caret" fill="#8fc4ff" font-style="normal"> |</tspan></text>
+
+<!-- signal panel -->
+<g class="fade" style="animation-delay:.8s">
+  <rect x="560" y="118" width="390" height="314" rx="14" fill="#0e1729" stroke="rgba(201,226,255,.12)"/>
+  <text x="578" y="144" class="mono" font-size="10.5" letter-spacing=".22em" fill="#97a1b3">SIGNAL TRACE</text>
+  <circle cx="916" cy="140" r="3.2" fill="#5fd39b" class="led"/>
+  <text x="908" y="144" text-anchor="end" class="mono" font-size="10" letter-spacing=".18em" fill="#5d6880">LIVE</text>
+  <line x1="578" y1="156" x2="932" y2="156" stroke="rgba(201,226,255,.12)"/>
+  <text x="578" y="178" class="mono lane">CLK</text><text x="578" y="234" class="mono lane">EN</text><text x="578" y="290" class="mono lane">DATA</text><text x="578" y="346" class="mono lane">OUT</text>
+  <g clip-path="url(#wclip)"><line x1="632" y1="184" x2="936" y2="184" stroke="rgba(201,226,255,.12)" stroke-dasharray="2 4"/><path d="M632 184 H652 V164 H672 V184 H692 V164 H712 V184 H732 V164 H752 V184 H772 V164 H792 V184 H812 V164 H832 V184 H852 V164 H872 V184 H892 V164 H912 V184 H932 V164 H952 V184 H972 V164 H992 V184 H1012 V164 H1032 V184 H1052 V164 H1072 V184 H1092 V164 H1112 V184 H1132 V164 H1152 V184 H1172 V164 H1192 V184 H1212 V164 H1232 V184 H1252 V164 H1272 V184 H1292 V164 H1312" class="wv w0" stroke="#8fc4ff"/><line x1="632" y1="240" x2="936" y2="240" stroke="rgba(201,226,255,.12)" stroke-dasharray="2 4"/><path d="M632 240 H652 H672 V220 H692 H712 H732 H752 H772 H792 H812 H832 H852 H872 H892 H912 V240 H932 H952 H972 H992 V220 H1012 H1032 H1052 H1072 H1092 H1112 H1132 H1152 H1172 H1192 H1212 H1232 V240 H1252 H1272 H1292 H1312" class="wv w1" stroke="#8fc4ff"/><line x1="632" y1="296" x2="936" y2="296" stroke="rgba(201,226,255,.12)" stroke-dasharray="2 4"/><path d="M632 296 H652 V276 H672 H692 V296 H712 V276 H732 V296 H752 H772 V276 H792 H812 H832 V296 H852 V276 H872 V296 H892 H912 V276 H932 V296 H952 H972 V276 H992 H1012 V296 H1032 V276 H1052 V296 H1072 H1092 V276 H1112 H1132 H1152 V296 H1172 V276 H1192 V296 H1212 H1232 V276 H1252 V296 H1272 H1292 V276 H1312" class="wv w2" stroke="#8fc4ff"/><line x1="632" y1="352" x2="936" y2="352" stroke="rgba(201,226,255,.12)" stroke-dasharray="2 4"/><path d="M632 352 H652 H672 H692 V332 H712 H732 V352 H752 V332 H772 V352 H792 H812 V332 H832 H852 H872 V352 H892 V332 H912 V352 H932 H952 H972 H992 H1012 V332 H1032 H1052 V352 H1072 V332 H1092 V352 H1112 H1132 V332 H1152 H1172 H1192 V352 H1212 V332 H1232 V352 H1252 H1272 H1292 H1312" class="wv w3" stroke="#f3eee4"/>
+    <g class="cursor"><line x1="633" y1="150" x2="633" y2="366" stroke="#c9e2ff" stroke-opacity=".55" stroke-dasharray="3 3"/>
+      <circle cx="633" cy="150" r="2.5" fill="#c9e2ff"/></g>
+  </g>
+  <rect x="632" y="150" width="20" height="220" fill="url(#fadeL)"/>
+  <rect x="916" y="150" width="20" height="220" fill="url(#fadeR)"/>
+  <line x1="578" y1="384" x2="932" y2="384" stroke="rgba(201,226,255,.12)"/>
+  <text x="578" y="409" class="mono" font-size="10.5" letter-spacing=".12em" fill="#5d6880">module <tspan fill="#8fc4ff">ys_core</tspan> · Verilog HDL · RTL</text>
+  <text x="932" y="409" text-anchor="end" class="mono" font-size="10.5" fill="#5d6880">100 MHz</text>
+</g>
+
+<!-- work -->
+<g class="fade" style="animation-delay:1.45s">
+  <text x="50" y="462" class="mono kick">SELECTED WORK</text>
+  <text x="950" y="462" text-anchor="end" class="mono kick">04 PROJECTS</text>
+</g>
+<g class="pj" style="animation-delay:1.6s">
+  <line x1="50" y1="478" x2="260" y2="478" stroke="rgba(201,226,255,.12)"/>
+  <line x1="50" y1="478" x2="260" y2="478" class="pjl" style="animation-delay:1.6s"/>
+  <text x="50" y="500" class="mono idx">01</text>
+  <text x="50" y="528" class="serif pt">BlindGuard</text>
+  <text x="50" y="550" class="sans pd">Blind-spot alert for heavy vehicles</text>
+  <text x="50" y="570" class="mono ptech">Arduino · Ultrasonic</text></g><g class="pj" style="animation-delay:1.78s">
+  <line x1="275" y1="478" x2="485" y2="478" stroke="rgba(201,226,255,.12)"/>
+  <line x1="275" y1="478" x2="485" y2="478" class="pjl" style="animation-delay:1.78s"/>
+  <text x="275" y="500" class="mono idx">02</text>
+  <text x="275" y="528" class="serif pt">SwachhFlush</text>
+  <text x="275" y="550" class="sans pd">Self-cleaning public toilet</text>
+  <text x="275" y="570" class="mono ptech">IR sensor · Automation</text></g><g class="pj" style="animation-delay:1.96s">
+  <line x1="500" y1="478" x2="710" y2="478" stroke="rgba(201,226,255,.12)"/>
+  <line x1="500" y1="478" x2="710" y2="478" class="pjl" style="animation-delay:1.96s"/>
+  <text x="500" y="500" class="mono idx">03</text>
+  <text x="500" y="528" class="serif pt">Optimus</text>
+  <text x="500" y="550" class="sans pd">Personal AI voice assistant</text>
+  <text x="500" y="570" class="mono ptech">Python · Speech AI</text></g><g class="pj" style="animation-delay:2.14s">
+  <line x1="725" y1="478" x2="935" y2="478" stroke="rgba(201,226,255,.12)"/>
+  <line x1="725" y1="478" x2="935" y2="478" class="pjl" style="animation-delay:2.14s"/>
+  <text x="725" y="500" class="mono idx">04</text>
+  <text x="725" y="528" class="serif pt">ScamShield</text>
+  <text x="725" y="550" class="sans pd">Scam-message checker for elders</text>
+  <text x="725" y="570" class="mono ptech">Python · Social impact</text></g>
+
+<!-- toolkit -->
+<line x1="50" y1="598" x2="950" y2="598" stroke="rgba(201,226,255,.12)" class="draw" style="animation-delay:2.3s"/>
+<g class="fade" style="animation-delay:2.4s">
+  <text x="50" y="624" class="mono kick">TOOLKIT</text>
+  <text x="140" y="624" class="mono" font-size="11.5" letter-spacing=".04em" fill="#97a1b3">Verilog <tspan fill="#5d6880">/</tspan> CMOS <tspan fill="#5d6880">/</tspan> FSM Design <tspan fill="#5d6880">/</tspan> Embedded C <tspan fill="#5d6880">/</tspan> Arduino <tspan fill="#5d6880">/</tspan> Microcontrollers <tspan fill="#5d6880">/</tspan> UART · I2C · SPI <tspan fill="#5d6880">/</tspan> Python</text>
+</g>
+</svg>
