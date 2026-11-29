@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="800" viewBox="0 0 1000 800" role="img" aria-labelledby="t d">
-  <title id="t">Yashwanth Sanjai S — Stark HUD profile card</title>
+  <title id="t">Yashwanth Sanjai S — Nano profile card</title>
   <desc id="d">B.Tech ECE student, class of 2029. Focus: embedded systems, VLSI and hardware. Projects: BlindGuard, SwachhFlush, Optimus, ScamShield.</desc>
   <defs>
-    <radialGradient id="bgG" cx="80%" cy="0%" r="90%"><stop offset="0" stop-color="#0f2a3d"/><stop offset=".55" stop-color="#070b10"/><stop offset="1" stop-color="#05070a"/></radialGradient>
-    <pattern id="hex" width="28" height="50" patternUnits="userSpaceOnUse"><path d="M14 33L0 25V8L14 0l14 8v17L14 33zm0 0v17" fill="none" stroke="#5fd4ff" stroke-opacity=".06"/></pattern>
-    <radialGradient id="coreG"><stop offset="0" stop-color="#ffffff"/><stop offset=".4" stop-color="#c8f5ff"/><stop offset=".75" stop-color="#5fd4ff"/><stop offset="1" stop-color="#1b7fb0" stop-opacity=".15"/></radialGradient>
-    <radialGradient id="haloG"><stop offset=".3" stop-color="#5fd4ff" stop-opacity=".35"/><stop offset="1" stop-color="#5fd4ff" stop-opacity="0"/></radialGradient>
-    <linearGradient id="lineG" x1="0" x2="1"><stop offset="0" stop-color="#ff3b4e"/><stop offset=".35" stop-color="#5fd4ff"/><stop offset="1" stop-color="#5fd4ff" stop-opacity="0"/></linearGradient>
-    <linearGradient id="scanG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fd4ff" stop-opacity="0"/><stop offset=".85" stop-color="#5fd4ff" stop-opacity=".08"/><stop offset="1" stop-color="#b5f0ff" stop-opacity=".35"/></linearGradient>
-    <linearGradient id="panelG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e1820" stop-opacity=".95"/><stop offset="1" stop-color="#0a1016" stop-opacity=".9"/></linearGradient>
+    <radialGradient id="bgG" cx="80%" cy="0%" r="90%"><stop offset="0" stop-color="#3a0a10"/><stop offset=".55" stop-color="#0d0607"/><stop offset="1" stop-color="#070405"/></radialGradient>
+    <pattern id="hex" width="28" height="50" patternUnits="userSpaceOnUse"><path d="M14 33L0 25V8L14 0l14 8v17L14 33zm0 0v17" fill="none" stroke="#f2c14e" stroke-opacity=".06"/></pattern>
+    <radialGradient id="coreG" cx="38%" cy="32%"><stop offset="0" stop-color="#fff3d6"/><stop offset=".3" stop-color="#f2c14e"/><stop offset=".72" stop-color="#d61f30"/><stop offset="1" stop-color="#5c0811"/></radialGradient>
+    <radialGradient id="haloG"><stop offset=".3" stop-color="#f2c14e" stop-opacity=".35"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient>
+    <linearGradient id="lineG" x1="0" x2="1"><stop offset="0" stop-color="#ff4a5a"/><stop offset=".35" stop-color="#f2c14e"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></linearGradient>
+    <linearGradient id="scanG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2c14e" stop-opacity="0"/><stop offset=".85" stop-color="#f2c14e" stop-opacity=".08"/><stop offset="1" stop-color="#ffe3a3" stop-opacity=".35"/></linearGradient>
+    <linearGradient id="panelG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e0d0f" stop-opacity=".95"/><stop offset="1" stop-color="#140809" stop-opacity=".9"/></linearGradient>
     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
     <clipPath id="card"><rect width="1000" height="800" rx="16"/></clipPath>
   </defs>
   <style>
     .mono { font-family: Consolas, "SFMono-Regular", Menlo, "Liberation Mono", "Courier New", monospace; }
     .sans { font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
-    .ink { fill: #e4f0f6; } .muted { fill: #8fa4b1; } .dim { fill: #56707e; } .arc { fill: #5fd4ff; } .red { fill: #ff3b4e; } .green { fill: #7dffb2; }
-    .panel { fill: url(#panelG); stroke: #5fd4ff; stroke-opacity: .2; }
+    .ink { fill: #f7efe7; } .muted { fill: #b9a79d; } .dim { fill: #7d6b63; } .arc { fill: #f2c14e; } .red { fill: #ff4a5a; } .green { fill: #ffe3a3; }
+    .panel { fill: url(#panelG); stroke: #f2c14e; stroke-opacity: .2; }
     .sec { font-size: 11.5px; letter-spacing: 3px; }
     .r-slow { transform-origin: 118px 128px; animation: spin 30s linear infinite; }
     .r-mid  { transform-origin: 118px 128px; animation: spin 12s linear infinite reverse; }
@@ -44,38 +44,32 @@
     <rect width="1000" height="800" fill="url(#hex)"/>
     <rect class="scan" x="0" y="0" width="1000" height="140" fill="url(#scanG)"/>
   </g>
-  <rect x=".5" y=".5" width="999" height="799" rx="16" fill="none" stroke="#5fd4ff" stroke-opacity=".25"/>
+  <rect x=".5" y=".5" width="999" height="799" rx="16" fill="none" stroke="#f2c14e" stroke-opacity=".25"/>
   <!-- HUD corner brackets -->
-  <g fill="none" stroke="#5fd4ff" stroke-width="2">
+  <g fill="none" stroke="#f2c14e" stroke-width="2">
     <path d="M24 54V24h30M946 24h30v30M976 746v30h-30M54 776H24v-30"/>
   </g>
-  <path d="M24 64v40M976 696v40" stroke="#ff3b4e" stroke-width="2"/>
+  <path d="M24 64v40M976 696v40" stroke="#ff4a5a" stroke-width="2"/>
 
   <!-- Top strip -->
-  <text x="56" y="56" class="mono dim" font-size="10.5" letter-spacing="2.5">YS · MARK I  //  PROFILE INTERFACE</text>
-  <circle class="blink" cx="800" cy="52" r="3.5" fill="#7dffb2"/>
-  <text x="944" y="56" text-anchor="end" class="mono green" font-size="10.5" letter-spacing="2.5">SYSTEMS ONLINE</text>
+  <text x="56" y="56" class="mono dim" font-size="10.5" letter-spacing="2.5">YS · NANO  //  PROFILE INTERFACE</text>
+  <circle class="blink" cx="800" cy="52" r="3.5" fill="#ffe3a3"/>
+  <text x="944" y="56" text-anchor="end" class="mono green" font-size="10.5" letter-spacing="2.5">NANO-CORE LIVE</text>
 
   <!-- ============ HEADER: reactor + name ============ -->
   <circle cx="118" cy="128" r="62" fill="url(#haloG)"/>
-  <g class="r-slow" fill="none" stroke="#5fd4ff">
+  <g class="r-slow" fill="none" stroke="#f2c14e">
     <circle cx="118" cy="128" r="56" stroke-opacity=".35" stroke-dasharray="1.5 5"/>
     <path d="M118 66v8M118 182v8M56 128h8M172 128h8" stroke-opacity=".7" stroke-width="1.6"/>
   </g>
   <g class="r-mid" fill="none" stroke-linecap="round">
-    <circle cx="118" cy="128" r="47" stroke="#5fd4ff" stroke-width="2.6" stroke-dasharray="70 225" filter="url(#glow)"/>
-    <circle cx="118" cy="128" r="47" stroke="#ff3b4e" stroke-width="2.6" stroke-dasharray="22 273" stroke-dashoffset="-150"/>
+    <circle cx="118" cy="128" r="47" stroke="#f2c14e" stroke-width="2.6" stroke-dasharray="70 225" filter="url(#glow)"/>
+    <circle cx="118" cy="128" r="47" stroke="#ff4a5a" stroke-width="2.6" stroke-dasharray="22 273" stroke-dashoffset="-150"/>
   </g>
-  <g class="r-coil" fill="rgba(95,212,255,.16)" stroke="#5fd4ff" stroke-opacity=".75">
-    <rect x="114" y="91" width="8" height="12"/><rect x="114" y="91" width="8" height="12" transform="rotate(36 118 128)"/>
-    <rect x="114" y="91" width="8" height="12" transform="rotate(72 118 128)"/><rect x="114" y="91" width="8" height="12" transform="rotate(108 118 128)"/>
-    <rect x="114" y="91" width="8" height="12" transform="rotate(144 118 128)"/><rect x="114" y="91" width="8" height="12" transform="rotate(180 118 128)"/>
-    <rect x="114" y="91" width="8" height="12" transform="rotate(216 118 128)"/><rect x="114" y="91" width="8" height="12" transform="rotate(252 118 128)"/>
-    <rect x="114" y="91" width="8" height="12" transform="rotate(288 118 128)"/><rect x="114" y="91" width="8" height="12" transform="rotate(324 118 128)"/>
-  </g>
+  <g class="r-coil" fill="rgba(214,31,48,.35)" stroke="#f2c14e" stroke-opacity=".85"><polygon points="158.8,130.8 154.0,133.5 149.2,130.8 149.2,125.2 154.0,122.5 158.8,125.2"/><polygon points="151.9,151.9 147.1,154.7 142.4,151.9 142.4,146.4 147.1,143.7 151.9,146.4"/><polygon points="133.9,165.0 129.1,167.7 124.4,165.0 124.4,159.5 129.1,156.7 133.9,159.5"/><polygon points="111.6,165.0 106.9,167.7 102.1,165.0 102.1,159.5 106.9,156.7 111.6,159.5"/><polygon points="93.6,151.9 88.9,154.7 84.1,151.9 84.1,146.4 88.9,143.7 93.6,146.4"/><polygon points="86.8,130.8 82.0,133.5 77.2,130.8 77.2,125.2 82.0,122.5 86.8,125.2"/><polygon points="93.6,109.6 88.9,112.3 84.1,109.6 84.1,104.1 88.9,101.3 93.6,104.1"/><polygon points="111.6,96.5 106.9,99.3 102.1,96.5 102.1,91.0 106.9,88.3 111.6,91.0"/><polygon points="133.9,96.5 129.1,99.3 124.4,96.5 124.4,91.0 129.1,88.3 133.9,91.0"/><polygon points="151.9,109.6 147.1,112.3 142.4,109.6 142.4,104.1 147.1,101.3 151.9,104.1"/></g>
   <g class="core">
     <circle cx="118" cy="128" r="24" fill="url(#coreG)" filter="url(#glow)"/>
-    <text x="118" y="133" text-anchor="middle" class="sans" fill="#04131c" font-size="14" font-weight="800" letter-spacing=".5">YS</text>
+    <text x="118" y="133" text-anchor="middle" class="sans" fill="#fff6ea" font-size="14" font-weight="800" letter-spacing=".5">YS</text>
   </g>
 
   <text x="200" y="120" class="sans ink" font-size="36" font-weight="800" letter-spacing="3">YASHWANTH SANJAI S</text>
@@ -83,64 +77,64 @@
   <text x="200" y="164" class="sans muted" font-size="16">B.Tech ECE Student · Embedded Systems &amp; VLSI</text>
 
   <text x="857" y="94" text-anchor="middle" class="mono dim" font-size="10" letter-spacing="2.5">GRADUATION</text>
-  <path d="M782 102h162v36l-10 10H772v-36z" fill="rgba(95,212,255,.08)" stroke="#5fd4ff" stroke-opacity=".6"/>
+  <path d="M782 102h162v36l-10 10H772v-36z" fill="rgba(242,193,78,.08)" stroke="#f2c14e" stroke-opacity=".6"/>
   <text x="858" y="131" text-anchor="middle" class="sans ink" font-size="17" font-weight="800" letter-spacing="2.5">CLASS OF 2029</text>
-  <circle class="blink" cx="780" cy="168" r="3.5" fill="#7dffb2"/>
+  <circle class="blink" cx="780" cy="168" r="3.5" fill="#ffe3a3"/>
   <text x="790" y="172" class="mono muted" font-size="10.5" letter-spacing="1">OPEN TO INTERNSHIPS</text>
 
-  <line x1="56" y1="198" x2="944" y2="198" stroke="#5fd4ff" stroke-opacity=".2"/>
-  <line x1="56" y1="198" x2="176" y2="198" stroke="#ff3b4e" stroke-width="1.5" filter="url(#glow)"/>
+  <line x1="56" y1="198" x2="944" y2="198" stroke="#f2c14e" stroke-opacity=".2"/>
+  <line x1="56" y1="198" x2="176" y2="198" stroke="#ff4a5a" stroke-width="1.5" filter="url(#glow)"/>
 
   <!-- ============ 01 ORIGIN · 02 FOCUS ============ -->
-  <g class="mono arc sec"><path d="M56 220l4-4 4 4-4 4z" fill="none" stroke="#5fd4ff"/><text x="72" y="224">01 // ORIGIN</text></g>
+  <g class="mono arc sec"><path d="M56 220l4-4 4 4-4 4z" fill="none" stroke="#f2c14e"/><text x="72" y="224">01 // ORIGIN</text></g>
   <path d="M66 236h530v82l-10 10H56v-82z" class="panel"/>
-  <path d="M56 246v-10h10M586 328h10v-10" fill="none" stroke="#5fd4ff" stroke-width="2"/>
+  <path d="M56 246v-10h10M586 328h10v-10" fill="none" stroke="#f2c14e" stroke-width="2"/>
   <text x="78" y="266" class="sans ink" font-size="16.5" font-weight="700">B.Tech · Electronics &amp; Communication Engineering</text>
   <text x="78" y="292" class="sans muted" font-size="14">Kalasalingam Academy of Research and Education</text>
   <text x="78" y="312" class="mono dim" font-size="10.5" letter-spacing="1.5">TAMIL NADU · INDIA</text>
-  <path d="M488 290h88v20l-6 6h-88v-20z" fill="rgba(125,255,178,.08)" stroke="#7dffb2" stroke-opacity=".7"/>
+  <path d="M488 290h88v20l-6 6h-88v-20z" fill="rgba(125,255,178,.08)" stroke="#ffe3a3" stroke-opacity=".7"/>
   <text x="529" y="308" text-anchor="middle" class="mono green" font-size="11.5" letter-spacing="1.5">GRAD 2029</text>
 
-  <g class="mono arc sec"><path d="M616 220l4-4 4 4-4 4z" fill="none" stroke="#5fd4ff"/><text x="632" y="224">02 // FOCUS</text></g>
+  <g class="mono arc sec"><path d="M616 220l4-4 4 4-4 4z" fill="none" stroke="#f2c14e"/><text x="632" y="224">02 // FOCUS</text></g>
   <path d="M626 236h318v82l-10 10H616v-82z" class="panel"/>
-  <path d="M616 246v-10h10M934 328h10v-10" fill="none" stroke="#5fd4ff" stroke-width="2"/>
+  <path d="M616 246v-10h10M934 328h10v-10" fill="none" stroke="#f2c14e" stroke-width="2"/>
   <g class="sans ink" font-size="14.5">
     <text x="638" y="264"><tspan class="arc">◆</tspan>  Embedded Systems</text>
-    <text x="638" y="288"><tspan fill="#9d84ff">◆</tspan>  VLSI &amp; Digital Design</text>
+    <text x="638" y="288"><tspan fill="#ff4a5a">◆</tspan>  VLSI &amp; Digital Design</text>
     <text x="638" y="312"><tspan class="arc">◆</tspan>  Hardware &amp; Circuits</text>
   </g>
   <text x="926" y="312" text-anchor="end" class="mono dim" font-size="10" letter-spacing="1.5">PRIMARY</text>
 
   <!-- ============ 03 ARSENAL ============ -->
-  <g class="mono arc sec"><path d="M56 356l4-4 4 4-4 4z" fill="none" stroke="#5fd4ff"/><text x="72" y="360">03 // ARSENAL</text></g>
+  <g class="mono arc sec"><path d="M56 356l4-4 4 4-4 4z" fill="none" stroke="#f2c14e"/><text x="72" y="360">03 // ARSENAL</text></g>
   <g>
-    <path d="M56 372h888v38H56z" class="panel"/><path d="M56 372v38" stroke="#5fd4ff" stroke-width="3"/>
+    <path d="M56 372h888v38H56z" class="panel"/><path d="M56 372v38" stroke="#f2c14e" stroke-width="3"/>
     <text x="74" y="396" class="mono arc" font-size="12" letter-spacing="1.5">VLSI &amp; DIGITAL</text>
-    <line x1="244" y1="380" x2="244" y2="402" stroke="#5fd4ff" stroke-opacity=".2"/>
+    <line x1="244" y1="380" x2="244" y2="402" stroke="#f2c14e" stroke-opacity=".2"/>
     <text x="260" y="396" class="sans ink" font-size="14">Verilog HDL  •  CMOS  •  Combinational &amp; Sequential Logic  •  FSM Design  •  Testbenches</text>
 
-    <path d="M56 418h888v38H56z" class="panel"/><path d="M56 418v38" stroke="#5fd4ff" stroke-width="3"/>
+    <path d="M56 418h888v38H56z" class="panel"/><path d="M56 418v38" stroke="#f2c14e" stroke-width="3"/>
     <text x="74" y="442" class="mono arc" font-size="12" letter-spacing="1.5">EMBEDDED &amp; HW</text>
-    <line x1="244" y1="426" x2="244" y2="448" stroke="#5fd4ff" stroke-opacity=".2"/>
+    <line x1="244" y1="426" x2="244" y2="448" stroke="#f2c14e" stroke-opacity=".2"/>
     <text x="260" y="442" class="sans ink" font-size="14">Embedded C  •  Microcontrollers  •  Arduino  •  Sensors &amp; Interfacing  •  UART / I2C / SPI</text>
 
-    <path d="M56 464h888v38H56z" class="panel"/><path d="M56 464v38" stroke="#ff3b4e" stroke-width="3"/>
+    <path d="M56 464h888v38H56z" class="panel"/><path d="M56 464v38" stroke="#ff4a5a" stroke-width="3"/>
     <text x="74" y="488" class="mono arc" font-size="12" letter-spacing="1.5">CORE &amp; TOOLS</text>
-    <line x1="244" y1="472" x2="244" y2="494" stroke="#5fd4ff" stroke-opacity=".2"/>
+    <line x1="244" y1="472" x2="244" y2="494" stroke="#f2c14e" stroke-opacity=".2"/>
     <text x="260" y="488" class="sans ink" font-size="14">Analog &amp; Digital Electronics  •  Circuit Analysis  •  Python  •  Git &amp; GitHub  •  Vercel</text>
   </g>
 
   <!-- ============ 04 SUIT MODULES (projects) ============ -->
-  <g class="mono arc sec"><path d="M56 528l4-4 4 4-4 4z" fill="none" stroke="#5fd4ff"/><text x="72" y="532">04 // SUIT MODULES</text></g>
+  <g class="mono arc sec"><path d="M56 528l4-4 4 4-4 4z" fill="none" stroke="#f2c14e"/><text x="72" y="532">04 // DEPLOYED BUILDS</text></g>
   <g>
     <!-- MOD-01 BlindGuard: radar -->
     <path d="M66 544h203v94l-10 10H56v-94z" class="panel"/>
-    <path d="M56 554v-10h10" fill="none" stroke="#5fd4ff" stroke-width="2"/>
+    <path d="M56 554v-10h10" fill="none" stroke="#f2c14e" stroke-width="2"/>
     <g transform="translate(-675 0)">
-      <circle cx="900" cy="572" r="16" fill="none" stroke="#5fd4ff" stroke-opacity=".35"/>
-      <circle cx="900" cy="572" r="8" fill="none" stroke="#5fd4ff" stroke-opacity=".25"/>
-      <g class="sweep" style="transform-origin:900px 572px"><path d="M900 572L900 556A16 16 0 0 1 913 562Z" fill="#5fd4ff" fill-opacity=".5"/></g>
-      <circle class="blink" cx="906" cy="565" r="2" fill="#ff3b4e"/>
+      <circle cx="900" cy="572" r="16" fill="none" stroke="#f2c14e" stroke-opacity=".35"/>
+      <circle cx="900" cy="572" r="8" fill="none" stroke="#f2c14e" stroke-opacity=".25"/>
+      <g class="sweep" style="transform-origin:900px 572px"><path d="M900 572L900 556A16 16 0 0 1 913 562Z" fill="#f2c14e" fill-opacity=".5"/></g>
+      <circle class="blink" cx="906" cy="565" r="2" fill="#ff4a5a"/>
     </g>
     <text x="72" y="566" class="mono arc" font-size="10.5" letter-spacing="1.5">MOD-01 · HW</text>
     <text x="72" y="594" class="sans ink" font-size="19" font-weight="800">BlindGuard</text>
@@ -149,10 +143,10 @@
 
     <!-- MOD-02 SwachhFlush: IR waves -->
     <path d="M291 544h203v94l-10 10H281v-94z" class="panel"/>
-    <path d="M281 554v-10h10" fill="none" stroke="#5fd4ff" stroke-width="2"/>
-    <rect x="440" y="564" width="7" height="14" fill="none" stroke="#5fd4ff"/>
-    <circle cx="443.5" cy="571" r="1.6" fill="#ff3b4e"/>
-    <g fill="none" stroke="#5fd4ff" stroke-width="1.4"><path class="w1" d="M452 565q4 6 0 12"/><path class="w2" d="M458 562q6 9 0 18"/><path class="w3" d="M464 559q8 12 0 24"/></g>
+    <path d="M281 554v-10h10" fill="none" stroke="#f2c14e" stroke-width="2"/>
+    <rect x="440" y="564" width="7" height="14" fill="none" stroke="#f2c14e"/>
+    <circle cx="443.5" cy="571" r="1.6" fill="#ff4a5a"/>
+    <g fill="none" stroke="#f2c14e" stroke-width="1.4"><path class="w1" d="M452 565q4 6 0 12"/><path class="w2" d="M458 562q6 9 0 18"/><path class="w3" d="M464 559q8 12 0 24"/></g>
     <text x="297" y="566" class="mono arc" font-size="10.5" letter-spacing="1.5">MOD-02 · HW</text>
     <text x="297" y="594" class="sans ink" font-size="19" font-weight="800">SwachhFlush</text>
     <text x="297" y="616" class="sans muted" font-size="12.5">Auto-clean public toilet</text>
@@ -160,8 +154,8 @@
 
     <!-- MOD-03 Optimus: voice bars -->
     <path d="M516 544h203v94l-10 10H506v-94z" class="panel"/>
-    <path d="M506 554v-10h10" fill="none" stroke="#5fd4ff" stroke-width="2"/>
-    <g fill="#5fd4ff">
+    <path d="M506 554v-10h10" fill="none" stroke="#f2c14e" stroke-width="2"/>
+    <g fill="#f2c14e">
       <rect class="eq" x="668" y="560" width="3" height="22" style="animation-delay:-.2s"/>
       <rect class="eq" x="674" y="560" width="3" height="22" style="animation-delay:-.6s"/>
       <rect class="eq" x="680" y="560" width="3" height="22" style="animation-delay:-.1s"/>
@@ -175,9 +169,9 @@
 
     <!-- MOD-04 ScamShield: shield -->
     <path d="M741 544h203v94l-10 10H731v-94z" class="panel"/>
-    <path d="M731 554v-10h10" fill="none" stroke="#5fd4ff" stroke-width="2"/>
-    <path d="M910 557l13 5v9c0 8-6 13-13 17-7-4-13-9-13-17v-9z" fill="rgba(95,212,255,.1)" stroke="#5fd4ff"/>
-    <path class="blink" d="M904 571l4 4 8-8" fill="none" stroke="#7dffb2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M731 554v-10h10" fill="none" stroke="#f2c14e" stroke-width="2"/>
+    <path d="M910 557l13 5v9c0 8-6 13-13 17-7-4-13-9-13-17v-9z" fill="rgba(242,193,78,.1)" stroke="#f2c14e"/>
+    <path class="blink" d="M904 571l4 4 8-8" fill="none" stroke="#ffe3a3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="747" y="566" class="mono arc" font-size="10.5" letter-spacing="1.5">MOD-04 · SW</text>
     <text x="747" y="594" class="sans ink" font-size="19" font-weight="800">ScamShield</text>
     <text x="747" y="616" class="sans muted" font-size="12.5">Scam checker for elders</text>
@@ -185,26 +179,26 @@
   </g>
 
   <!-- ============ 05 COMMS ============ -->
-  <g class="mono arc sec"><path d="M56 676l4-4 4 4-4 4z" fill="none" stroke="#5fd4ff"/><text x="72" y="680">05 // COMMS UPLINK</text></g>
+  <g class="mono arc sec"><path d="M56 676l4-4 4 4-4 4z" fill="none" stroke="#f2c14e"/><text x="72" y="680">05 // COMMS UPLINK</text></g>
   <g class="mono" font-size="12">
     <path d="M64 692h227v38H56v-30z" class="panel"/>
-    <circle cx="74" cy="711" r="4" fill="#5fd4ff" filter="url(#glow)"/>
+    <circle cx="74" cy="711" r="4" fill="#f2c14e" filter="url(#glow)"/>
     <text x="88" y="715" class="ink">yashwanthsanjai.vercel.app</text>
 
     <path d="M309 692h197v38H301v-30z" class="panel"/>
-    <circle cx="319" cy="711" r="4" fill="#3b9cff"/>
+    <circle cx="319" cy="711" r="4" fill="#ff4a5a"/>
     <text x="333" y="715" class="ink">in/yashwanth-sanjai-s</text>
 
     <path d="M524 692h212v38H516v-30z" class="panel"/>
-    <circle cx="534" cy="711" r="4" fill="#ff3b4e"/>
+    <circle cx="534" cy="711" r="4" fill="#ff4a5a"/>
     <text x="548" y="715" class="ink">yashwanth7860@gmail.com</text>
 
     <path d="M754 692h190v38H746v-30z" class="panel"/>
-    <circle cx="764" cy="711" r="4" fill="#e4f0f6"/>
+    <circle cx="764" cy="711" r="4" fill="#f7efe7"/>
     <text x="778" y="715" class="ink">YASHWANTHSANJAI</text>
   </g>
 
   <!-- Footer readout -->
   <text x="56" y="762" class="mono dim" font-size="10.5" letter-spacing="1.5">POWER ROUTING:  PHYSICS → CIRCUITS → LOGIC → SILICON → SYSTEMS</text>
-  <text x="944" y="762" text-anchor="end" class="mono dim" font-size="10.5" letter-spacing="1.5">CORE <tspan class="arc">■■■■■■■■</tspan><tspan fill="#1d3a4a">■■</tspan> STABLE</text>
+  <text x="944" y="762" text-anchor="end" class="mono dim" font-size="10.5" letter-spacing="1.5">CORE <tspan class="arc">■■■■■■■■</tspan><tspan fill="#3a1a14">■■</tspan> STABLE</text>
 </svg>
