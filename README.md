@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://yashwanthsanjai.vercel.app">
-  <img src="./profile-card.svg" width="100%" alt="Yashwanth Sanjai S — B.Tech ECE student, Class of 2029. Embedded Systems, VLSI and Hardware." />
+  <img src="./profile-card-pro.svg" width="100%" alt="Yashwanth Sanjai S — B.Tech ECE student, Class of 2029. Embedded Systems, VLSI and Hardware." />
 </a>
 
 <br/><br/>
