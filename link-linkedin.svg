@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="84" viewBox="0 0 480 84" role="img" aria-label="Linkedin: Yashwanth Sanjai S">
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f0f12"/><stop offset="1" stop-color="#070708"/></linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#a9a9b0"/><stop offset="1" stop-color="#e6e6ea"/></linearGradient>
+ <linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3172f"/><stop offset="1" stop-color="#9c0d20"/></linearGradient>
+ <linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <radialGradient id="rg" cx="0%" cy="50%" r="60%"><stop offset="0" stop-color="#d0142f" stop-opacity=".18"/><stop offset="1" stop-color="#d0142f" stop-opacity="0"/></radialGradient>
+ <clipPath id="c"><rect x="4" y="4" width="472" height="76" rx="8"/></clipPath>
+</defs>
+<style>
+ .in{opacity:0;animation:in .7s ease forwards;animation-delay:0.51s} @keyframes in{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}
+ .sw{animation:sw 5s ease-in-out infinite;animation-delay:3.0999999999999996s} @keyframes sw{0%{transform:translateX(-200px)}40%,100%{transform:translateX(640px)}}
+ .ar{animation:ar 1.8s ease-in-out infinite} @keyframes ar{50%{transform:translateX(6px)}}
+ .ln{animation:ln 3.2s ease-in-out infinite;animation-delay:1.2000000000000002s} @keyframes ln{0%{transform:scaleX(0)}50%{transform:scaleX(1)}100%{transform:scaleX(0);transform-origin:right}}
+ .bar{animation:bar 2.4s ease-in-out infinite;animation-delay:0.8999999999999999s} @keyframes bar{50%{opacity:.55}}
+ .ring{transform-box:fill-box;transform-origin:center;animation:ring 6s linear infinite} @keyframes ring{to{transform:rotate(360deg)}}
+ @media (prefers-reduced-motion: reduce){*{animation:none!important} .in{opacity:1}}
+</style>
+<g class="in">
+ <rect x="4.5" y="4.5" width="471" height="75" rx="8" fill="url(#g)" stroke="rgba(255,255,255,.09)"/>
+ <g clip-path="url(#c)">
+  <rect x="4" y="4" width="472" height="76" fill="url(#rg)"/>
+  <rect x="0" y="0" width="160" height="84" fill="url(#sh)" class="sw"/>
+  <rect x="4" y="4" width="5" height="76" fill="url(#r)" class="bar"/>
+  <rect x="88" y="77" width="360" height="1.5" fill="#ff3348" style="transform-origin:88px 0" class="ln"/>
+ </g>
+ <g transform="translate(50 42)">
+  <rect x="-22" y="-22" width="44" height="44" rx="4" fill="#141417" stroke="rgba(255,255,255,.12)"/>
+  <rect x="-27" y="-27" width="54" height="54" rx="6" fill="none" stroke="#d0142f" stroke-opacity=".55" stroke-dasharray="4 8" class="ring"/>
+  <text y="6" text-anchor="middle" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-weight="800" font-size="16" fill="#d9d9dc">in</text>
+ </g>
+ <text x="94" y="36" font-family="Impact, Anton, 'Haettenschweiler', 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="20" letter-spacing="2" fill="url(#metal)">LINKEDIN</text>
+ <text x="94" y="60" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="15" fill="#9b9ba3">Yashwanth Sanjai S</text>
+ <g transform="translate(432 42)"><g class="ar"><path d="M-8 0 H8 M2 -6 L8 0 L2 6" fill="none" stroke="#ff3348" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+</g>
+</svg>
