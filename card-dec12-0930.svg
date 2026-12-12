@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="670" viewBox="0 0 1000 670" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="746" viewBox="0 0 1000 746" role="img" aria-labelledby="t d">
 <title id="t">Yashwanth Sanjai S</title>
-<desc id="d">B.Tech Electronics and Communication Engineering, Kalasalingam Academy of Research and Education, Class of 2029. Embedded systems, VLSI and hardware. Projects: BlindGuard, SwachhFlush, Optimus, ScamShield.</desc>
+<desc id="d">B.Tech Electronics and Communication Engineering, Kalasalingam Academy of Research and Education, Class of 2029. Embedded systems, VLSI and hardware. Projects: BlindGuard, SwachhFlush, Optimus, ScamShield, BookCycle, SeniorConnect, NoteVault, CampusFix.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c0c0e"/><stop offset=".55" stop-color="#060607"/><stop offset="1" stop-color="#0b0507"/></linearGradient>
  <radialGradient id="rg1" cx="78%" cy="38%" r="40%"><stop offset="0" stop-color="#d0142f" stop-opacity=".22"/><stop offset="1" stop-color="#d0142f" stop-opacity="0"/></radialGradient>
@@ -22,7 +22,7 @@
  <linearGradient id="wedge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d0142f" stop-opacity="0"/><stop offset="1" stop-color="#d0142f" stop-opacity=".35"/></linearGradient>
  <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3" result="n"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .07"/></feComponentTransfer></filter>
  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
- <clipPath id="card"><rect x="10" y="10" width="980" height="650" rx="14"/></clipPath>
+ <clipPath id="card"><rect x="10" y="10" width="980" height="726" rx="14"/></clipPath>
  <clipPath id="ban"><rect x="50" y="126" width="440" height="98"/></clipPath>
 </defs>
 <style>
@@ -54,20 +54,20 @@
  @keyframes pulse{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
  .bar{transform-box:fill-box;transform-origin:top;transform:scaleY(0);animation:bar .7s ease forwards} @keyframes bar{to{transform:scaleY(1)}}
  .draw{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 1.4s ease forwards} @keyframes draw{to{stroke-dashoffset:0}}
- .edge{animation:edge 8s linear infinite} @keyframes edge{to{stroke-dashoffset:-3160}}
+ .edge{animation:edge 8s linear infinite} @keyframes edge{to{stroke-dashoffset:-3408}}
  .flick{animation:flick 6s steps(1) infinite} @keyframes flick{0%,93%,96%,100%{opacity:1}94%{opacity:.4}97%{opacity:.7}}
  @media (prefers-reduced-motion: reduce){*{animation:none!important} .intro{display:none} .up,.fade,.slam,.zoom{opacity:1} .bar{transform:none} .draw{stroke-dashoffset:0}}
 </style>
 
 <g clip-path="url(#card)">
- <rect x="10" y="10" width="980" height="650" fill="url(#bg)"/>
- <rect x="10" y="10" width="980" height="650" fill="url(#rg1)"/>
- <rect x="10" y="10" width="980" height="650" fill="url(#rg2)"/>
- <rect x="10" y="10" width="980" height="650" filter="url(#grain)"/>
- <rect x="10" y="10" width="980" height="650" fill="url(#vig)"/>
+ <rect x="10" y="10" width="980" height="726" fill="url(#bg)"/>
+ <rect x="10" y="10" width="980" height="726" fill="url(#rg1)"/>
+ <rect x="10" y="10" width="980" height="726" fill="url(#rg2)"/>
+ <rect x="10" y="10" width="980" height="726" filter="url(#grain)"/>
+ <rect x="10" y="10" width="980" height="726" fill="url(#vig)"/>
 </g>
-<rect x="10.5" y="10.5" width="979" height="649" rx="13.5" fill="none" stroke="rgba(255,255,255,.08)"/>
-<rect x="10.5" y="10.5" width="979" height="649" rx="13.5" fill="none" stroke="#ff3348" stroke-opacity=".8" stroke-width="1.3" stroke-dasharray="140 3120" class="edge"/>
+<rect x="10.5" y="10.5" width="979" height="725" rx="13.5" fill="none" stroke="rgba(255,255,255,.08)"/>
+<rect x="10.5" y="10.5" width="979" height="725" rx="13.5" fill="none" stroke="#ff3348" stroke-opacity=".8" stroke-width="1.3" stroke-dasharray="140 3268" class="edge"/>
 
 <!-- top strip -->
 <g class="fade" style="animation-delay:1.9s">
@@ -116,7 +116,7 @@
 <g class="fade" style="animation-delay:2.2s">
  <text x="50" y="408" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-weight="700" font-size="10.5" letter-spacing="4" fill="#d9d9dc">CASE FILES</text>
  <line x1="160" y1="404" x2="830" y2="404" stroke="rgba(255,255,255,.08)"/>
- <text x="950" y="408" text-anchor="end" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-weight="700" font-size="10.5" letter-spacing="4" fill="#ff3348">06 ACTIVE</text>
+ <text x="950" y="408" text-anchor="end" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-weight="700" font-size="10.5" letter-spacing="4" fill="#ff3348">08 ACTIVE</text>
 </g>
 <g class="up" style="animation-delay:2.30s">
  <rect x="50" y="420" width="290" height="68" fill="#0e0e11" stroke="rgba(255,255,255,.08)"/>
@@ -167,21 +167,40 @@
  <text x="678" y="539" font-family="Impact, Anton, 'Haettenschweiler', 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="24" letter-spacing="1" fill="url(#metal)">SENIORCONNECT</text>
  <text x="678" y="556" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9b9ba3">College mentorship board</text>
 </g>
+ <g class="up" style="animation-delay:3.20s">
+ <rect x="50" y="572" width="445" height="68" fill="#0e0e11" stroke="rgba(255,255,255,.08)"/>
+ <rect x="50" y="572" width="3" height="68" fill="#d0142f" class="bar" style="animation-delay:3.40s"/>
+ <path d="M479 572 h16 v16" fill="none" stroke="#d0142f" stroke-opacity=".8"/>
+ <text x="68" y="589" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-weight="700" font-size="9.5" letter-spacing="3" fill="#ff3348">FILE 07</text>
+ <text x="132" y="589" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="9" letter-spacing="1.6" fill="#5f5f68">REACT · FIREBASE · OCR · AI TUTOR</text>
+ <text x="68" y="615" font-family="Impact, Anton, 'Haettenschweiler', 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="24" letter-spacing="1" fill="url(#metal)">NOTEVAULT</text>
+ <text x="68" y="632" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9b9ba3">College notes and question-paper library with an AI tutor</text>
+</g> <g class="up" style="animation-delay:3.35s">
+ <rect x="505" y="572" width="445" height="68" fill="#0e0e11" stroke="rgba(255,255,255,.08)"/>
+ <rect x="505" y="572" width="3" height="68" fill="#d0142f" class="bar" style="animation-delay:3.55s"/>
+ <path d="M934 572 h16 v16" fill="none" stroke="#d0142f" stroke-opacity=".8"/>
+ <text x="523" y="589" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-weight="700" font-size="9.5" letter-spacing="3" fill="#ff3348">FILE 08</text>
+ <text x="587" y="589" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="9" letter-spacing="1.6" fill="#5f5f68">REACT · FIREBASE · ROLE-BASED DASHBOARDS</text>
+ <text x="523" y="615" font-family="Impact, Anton, 'Haettenschweiler', 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="24" letter-spacing="1" fill="url(#metal)">CAMPUSFIX</text>
+ <text x="523" y="632" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9b9ba3">Hostel complaint tracker with a public days-pending count</text>
+</g>
 
 <!-- abilities -->
-<g class="fade" style="animation-delay:2.9s">
- <text x="50" y="596" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-weight="700" font-size="10.5" letter-spacing="4" fill="#d9d9dc">ABILITIES</text>
- <text x="160" y="596" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" letter-spacing=".6" fill="#9b9ba3">Verilog HDL <tspan fill="#d0142f">◆</tspan> CMOS <tspan fill="#d0142f">◆</tspan> FSM Design <tspan fill="#d0142f">◆</tspan> Embedded C <tspan fill="#d0142f">◆</tspan> Arduino <tspan fill="#d0142f">◆</tspan> Microcontrollers <tspan fill="#d0142f">◆</tspan> UART · I2C · SPI <tspan fill="#d0142f">◆</tspan> Python</text>
+<g class="fade" style="animation-delay:3.4s">
+ <text x="50" y="672" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-weight="700" font-size="10.5" letter-spacing="4" fill="#d9d9dc">ABILITIES</text>
+ <text x="160" y="672" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" letter-spacing=".6" fill="#9b9ba3">Verilog HDL <tspan fill="#d0142f">◆</tspan> CMOS <tspan fill="#d0142f">◆</tspan> FSM Design <tspan fill="#d0142f">◆</tspan> Embedded C <tspan fill="#d0142f">◆</tspan> Arduino <tspan fill="#d0142f">◆</tspan> Microcontrollers <tspan fill="#d0142f">◆</tspan> UART · I2C · SPI <tspan fill="#d0142f">◆</tspan> Python</text>
 </g>
-<line x1="50" y1="612" x2="950" y2="612" stroke="rgba(255,255,255,.08)" class="draw" style="animation-delay:3s"/>
-<g class="fade" style="animation-delay:3.1s">
- <text x="500" y="0" text-anchor="middle" transform="translate(0 636) scale(1 1.55)" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="9" letter-spacing="1.2" fill="#5f5f68" textLength="900" lengthAdjust="spacing">B.TECH ELECTRONICS &amp; COMMUNICATION ENGINEERING  /  KALASALINGAM ACADEMY OF RESEARCH AND EDUCATION  /  CLASS OF 2029  /  EMBEDDED SYSTEMS · VLSI · HARDWARE  /  TAMIL NADU · INDIA</text>
+<line x1="50" y1="688" x2="950" y2="688" stroke="rgba(255,255,255,.08)" class="draw" style="animation-delay:3.5s"/>
+<g class="fade" style="animation-delay:3.6s">
+ <text x="500" y="0" text-anchor="middle" transform="translate(0 712) scale(1 1.55)" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="9" letter-spacing="1.2" fill="#5f5f68" textLength="900" lengthAdjust="spacing">B.TECH ELECTRONICS &amp; COMMUNICATION ENGINEERING  /  KALASALINGAM ACADEMY OF RESEARCH AND EDUCATION  /  CLASS OF 2029  /  EMBEDDED SYSTEMS · VLSI · HARDWARE  /  TAMIL NADU · INDIA</text>
 </g>
 
 <!-- cinematic intro -->
 <g class="intro" clip-path="url(#card)">
+<g transform="translate(0 10) scale(1 1.11692) translate(0 -10)">
  <rect x="10" y="10" width="980" height="650" fill="#050506"/>
  <g class="pf" style="animation-delay:0.57s"><rect x="10.0" y="10.0" width="196.5" height="217.2" fill="#7a0a19" stroke="#000" stroke-width="3"/><text x="108.0" y="166.0" text-anchor="middle" font-family="Impact, Anton, 'Haettenschweiler', 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="91" fill="#fff" fill-opacity=".22">RTL</text></g><g class="pf" style="animation-delay:0.03s"><rect x="206.0" y="10.0" width="196.5" height="217.2" fill="#0a0a0b" stroke="#000" stroke-width="3"/><text x="304.0" y="166.0" text-anchor="middle" font-family="Impact, Anton, 'Haettenschweiler', 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="134" fill="#d0142f" fill-opacity=".22">Σ</text></g><g class="pf" style="animation-delay:0.22s"><rect x="402.0" y="10.0" width="196.5" height="217.2" fill="#d0142f" stroke="#000" stroke-width="3"/><text x="500.0" y="166.0" text-anchor="middle" font-family="Impact, Anton, 'Haettenschweiler', 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="134" fill="#fff" fill-opacity=".22">Y</text></g><g class="pf" style="animation-delay:0.13s"><rect x="598.0" y="10.0" width="196.5" height="217.2" fill="url(#pnl)" stroke="#000" stroke-width="3"/><text x="696.0" y="166.0" text-anchor="middle" font-family="Impact, Anton, 'Haettenschweiler', 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="134" fill="#d0142f" fill-opacity=".22">S</text></g><g class="pf" style="animation-delay:0.25s"><rect x="794.0" y="10.0" width="196.5" height="217.2" fill="#1d1d21" stroke="#000" stroke-width="3"/><text x="892.0" y="166.0" text-anchor="middle" font-family="Impact, Anton, 'Haettenschweiler', 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="91" fill="#d0142f" fill-opacity=".22">VLSI</text></g><g class="pf" style="animation-delay:0.33s"><rect x="10.0" y="226.7" width="196.5" height="217.2" fill="#d0142f" stroke="#000" stroke-width="3"/><text x="108.0" y="382.7" text-anchor="middle" font-family="Impact, Anton, 'Haettenschweiler', 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="134" fill="#fff" fill-opacity=".22">Y</text></g><g class="pf" style="animation-delay:0.34s"><rect x="206.0" y="226.7" width="196.5" height="217.2" fill="url(#pnl2)" stroke="#000" stroke-width="3"/><text x="304.0" y="382.7" text-anchor="middle" font-family="Impact, Anton, 'Haettenschweiler', 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="91" fill="#fff" fill-opacity=".22">VLSI</text></g><g class="pf" style="animation-delay:0.38s"><rect x="402.0" y="226.7" width="196.5" height="217.2" fill="#0a0a0b" stroke="#000" stroke-width="3"/><text x="500.0" y="382.7" text-anchor="middle" font-family="Impact, Anton, 'Haettenschweiler', 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="134" fill="#d0142f" fill-opacity=".22">Y</text></g><g class="pf" style="animation-delay:0.35s"><rect x="598.0" y="226.7" width="196.5" height="217.2" fill="url(#pnl)" stroke="#000" stroke-width="3"/><text x="696.0" y="382.7" text-anchor="middle" font-family="Impact, Anton, 'Haettenschweiler', 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="134" fill="#d0142f" fill-opacity=".22">Y</text></g><g class="pf" style="animation-delay:0.03s"><rect x="794.0" y="226.7" width="196.5" height="217.2" fill="#141416" stroke="#000" stroke-width="3"/><text x="892.0" y="382.7" text-anchor="middle" font-family="Impact, Anton, 'Haettenschweiler', 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="91" fill="#d0142f" fill-opacity=".22">ECE</text></g><g class="pf" style="animation-delay:0.25s"><rect x="10.0" y="443.3" width="196.5" height="217.2" fill="#7a0a19" stroke="#000" stroke-width="3"/><text x="108.0" y="599.3" text-anchor="middle" font-family="Impact, Anton, 'Haettenschweiler', 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="134" fill="#fff" fill-opacity=".22">Σ</text></g><g class="pf" style="animation-delay:0.34s"><rect x="206.0" y="443.3" width="196.5" height="217.2" fill="#d0142f" stroke="#000" stroke-width="3"/><text x="304.0" y="599.3" text-anchor="middle" font-family="Impact, Anton, 'Haettenschweiler', 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="134" fill="#fff" fill-opacity=".22">Σ</text></g><g class="pf" style="animation-delay:0.41s"><rect x="402.0" y="443.3" width="196.5" height="217.2" fill="url(#pnl2)" stroke="#000" stroke-width="3"/><text x="500.0" y="599.3" text-anchor="middle" font-family="Impact, Anton, 'Haettenschweiler', 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="134" fill="#fff" fill-opacity=".22">S</text></g><g class="pf" style="animation-delay:0.34s"><rect x="598.0" y="443.3" width="196.5" height="217.2" fill="url(#pnl)" stroke="#000" stroke-width="3"/><text x="696.0" y="599.3" text-anchor="middle" font-family="Impact, Anton, 'Haettenschweiler', 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="91" fill="#d0142f" fill-opacity=".22">VLSI</text></g><g class="pf" style="animation-delay:0.06s"><rect x="794.0" y="443.3" width="196.5" height="217.2" fill="#7a0a19" stroke="#000" stroke-width="3"/><text x="892.0" y="599.3" text-anchor="middle" font-family="Impact, Anton, 'Haettenschweiler', 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="134" fill="#fff" fill-opacity=".22">IC</text></g>
  <rect x="10" y="10" width="980" height="650" fill="#d0142f" class="flare"/>
+</g>
 </g>
 </svg>
